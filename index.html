@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARÇAL DE OLIVEIRA GUEDES</title>
+    
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body style="background: linear-gradient(135deg, #001f3f 0%, #0074D9 100%); background-attachment: fixed; min-height: 100vh; color: white;">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="IMAGENS/logo.png" alt="Logo" style="height: 40px; margin-right: 10px;">
+                <span>Marçal de Oliveira</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos">Projetos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="py-5">
+        <div class="container px-5">
+            <div class="row gx-5 align-items-center justify-content-center">
+                <div class="col-lg-8 col-xl-7">
+                    <div class="my-5 text-center text-xl-start">
+                        <h1 class="display-5 fw-bolder mb-2">Bem-vindo ao meu Portfólio</h1>
+                        <p class="lead fw-normal mb-4">Desenvolvedor Full Stack & Automação.</p>
+                        <div class="d-grid gap-3 d-sm-flex">
+                            <a class="btn btn-primary btn-lg px-4 shadow" href="#projetos">Ver Projetos</a>
+                            <a class="btn btn-outline-light btn-lg px-4" href="https://github.com/marcal-png" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-5 d-none d-xl-block text-center">
+                    <img class="img-fluid rounded-3 shadow-lg" src="IMAGENS/img_home.png" alt="Home Image" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="projetos" class="py-5">
+        <div class="container px-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bolder">Meus Projetos no GitHub</h2>
+                <p class="lead fw-normal opacity-75">Repositórios carregados dinamicamente via API</p>
+            </div>
+            
+            <div id="project-container" class="row justify-content-center text-white">
+    TESTE: Se você está lendo isso, o HTML está certo.
+</div>
+                    <div class="spinner-border text-light" role="status">
+                        <span class="visually-hidden">Carregando...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="sobre" class="py-5 bg-dark text-white">
+    <div class="container px-5">
+        <div class="row gx-5 align-items-center">
+            <div class="col-lg-4 text-center mb-4 mb-lg-0">
+                <img class="img-fluid rounded-circle shadow-lg" src="IMAGENS/logo.png" alt="Marçal Oliveira" style="width: 250px; border: 3px solid #0074D9;">
+            </div>
+            <div class="col-lg-8">
+                <h2 class="fw-bolder mb-3">Sobre Mim</h2>
+                <p class="lead fw-normal mb-4">
+    Sou estudante de <strong class="text-info">Análise e Desenvolvimento de Sistemas</strong> e profissional na área de logística no <strong class="text-info">Mercado Livre</strong>, onde atuo como Problem Solver. 
+</p>
+<p class="mb-4">
+    Com mais de 10 anos de experiência em vendas consultivas, hoje foco minha carreira em <strong>Full Stack e Automação</strong>. Tenho experiência prática com Python, C#, JavaScript e RPA, sempre buscando otimizar processos e criar soluções tecnológicas eficientes.
+</p>
+                <div class="d-flex gap-3">
+                    <a href="https://www.linkedin.com/in/marcal-oliveira/" target="_blank" class="btn btn-outline-primary"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                    <a href="e-mail: consultorlogann@gmail.com" class="btn btn-outline-light"><i class="bi bi-envelope"></i> Contato</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-dark py-4 mt-auto">
+        <div class="container px-5 text-center">
+            <div class="small m-0 text-white">Copyright &copy; MARÇAL DE OLIVEIRA GUEDES - 2026</div>
+        </div>
+    </footer>
+
+    <script src="portfolio.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
